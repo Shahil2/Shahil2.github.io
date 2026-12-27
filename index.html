@@ -1,84 +1,44 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personal</title>
-    <link rel="stylesheet" href="style.css" type="text/css">
-</head>
-<body>
-    <header>
-        <a href="#" class="Logo">Logo</a>
-        <ul>
-            <li><a href="#" class="active">Home</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Work</a></li>
-            <li><a href="#">Contact</a></li>
-            
-        </ul>
-    </header>
-    <section>
-        <img src="stars.png" id="stars">
-        <img src="moon.png" id="moon">
-        <img src="mountains_behind.png" id="mountains_behind">
-        <h2 id="text">Moon Light</h2>
-        <a href="#sec" id="btn">Explore</a>
-        <img src="mountains_front.png" id="mountains_front">      
-    </section>
-    <div class="sec" id="sec">
-        <h2>Parallax Scrolling Effects</h2>
-        <p>fdsdryhjgfkmvb sdgsdgbdb zxcvsger bvdcvblsdgh 
-            ksdfgofafdsdryhjgfkmvb sdgsdgbdb zxcvsger bvdcvblsdgh 
-            ksdfgofa c,z cnsldfnsc cs
-            fdsdryhjgfkmvb sdgsdgbdb zxcvsger bvdcvblsdgh 
-            ksdfgofa c,z cnsldfnsc csfdsdryhjgfkmvb sdgsdgbdb zxcvsger bvdcvblsdgh 
-            ksdfgofa c,z cnsldfnsc cs
-            ksdfgofa c,z cnsldfnsc csfdsdryhjgfkmvb sdgsdgbdb zxcvsger bvdcvblsdgh 
-            ksdfgofa c,z cnsldfnsc csfdsdryhjgfkmv <br><br>
-            fdsdryhjgfkmvb sdgsdgbdb zxcvsger bvdcvblsdgh 
-            ksdfgofa c,z cnsldfnsc cs
-            fdsdryhjgfkmvb sdgsdgbdb zxcvsger bvdcvblsdgh 
-            ksdfgofa c,z cnsldfnsc csfdsdryhjgfkmvb sdgsdgbdb zxcvsger bvdcvblsdgh 
-            ksdfgofa c,z cnsldfnsc csfdsdryhjgfkmvb sdgsdgbdb zxcvsger bvdcvblsdgh 
-            ksdfgofa c,z cnsldfnsc cs
-            fdsdryhjgfkmvb sdgsdgbdb zxcvsger bvdcvblsdgh 
-            ksdfgofa c,z cnsldfnsc csfdsdryhjgfkmvb sdgsdgbdb zxcvsger bvdcvblsdgh 
-            ksdfgofa c,z cnsldfnsc cs <br><br>
-            fdsdryhjgfkmvb sdgsdgbdb zxcvsger bvdcvblsdgh 
-            ksdfgofa c,z cnsldfnsc cs
-            fdsdryhjgfkmvb sdgsdgbdb zxcvsger bvdcvblsdgh 
-            ksdfgofa c,z cnsldfnsc csfdsdryhjgfkmvb sdgsdgbdb zxcvsger bvdcvblsdgh 
-            ksdfgofa c,z cnsldfnsc csfdsdryhjgfkmvb sdgsdgbdb zxcvsger bvdcvblsdgh 
-            ksdfgofa c,z cnsldfnsc cs
-            fdsdryhjgfkmvb sdgsdgbdb zxcvsger bvdcvblsdgh 
-            ksdfgofa c,z cnsldfnsc csfdsdryhjgfkmvb sdgsdgbdb zxcvsger bvdcvblsdgh 
-            ksdfgofa c,z cnsldfnsc cs </p>         
-    </div>
-    <script>
-        let stars = document.getElementById('stars');
-        let moon = document.getElementById('moon');
-        let mountains_behind = document.getElementById('mountains_behind');
-        let btn = document.getElementById('btn');
-        let mountains_front = document.getElementById('mountains_front');
-        let header = document.querySelector('header');
+  <head>
+    <link rel="canonical" href="https://shahil2.github.io/">
+    <meta property="og:url" content="https://shahil2.github.io/">
+    <meta property="og:image" content="https://shahil2.github.io/intro.png">
+    <meta property="og:image:alt" content="Mohammed Shahil | Python &amp; Django Developer Portfolio">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
 
-
-        
-        window.addEventListener('scroll',function(){
-            let value = window.scrollY;
-            stars.style.left = value * 0.25 + 'px';
-            moon.style.top = value * 1.5 + 'px';
-            mountains_behind.style.top = value * .5 + 'px';
-            mountains_front.style.top = value * 0 + 'px';
-           text.style.marginRight = value * 4 + 'px';
-           text.style.marginTop = value * 1.5 + 'px';
-           btn.style.marginTop = value * 1.5 + 'px';
-           header.style.top = value * .5 + 'px';
-        })
-    </script>
-
-
-    
-</body>
-</html> 
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#09090b" />
+    <meta
+      name="description"
+      content="Mohammed Shahil — Python and Django developer. Explore my full-stack, freelance and AI-assisted web projects."
+    />
+    <meta property="og:title" content="Mohammed Shahil | Python & Django Developer" />
+    <meta
+      property="og:description"
+      content="Explore my featured projects, skills and developer experience."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="./assets/roboto-flex-latin-wght-normal-DKtweaBy.woff2"
+      crossorigin
+    />
+    <title>Mohammed Shahil | Python &amp; Django Developer Portfolio</title>
+    <script type="module" crossorigin src="./assets/index-CwexAaHj.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Cio9eep5.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript
+      >Mohammed Shahil — Python &amp; Django developer. Enable JavaScript for the interactive portfolio or
+      <a href="./Mohammed_Shahil_Resume.pdf">download my résumé (PDF)</a>.</noscript
+    >
+  </body>
+</html>
